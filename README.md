@@ -1,5 +1,7 @@
 # LinkMeter Download Report
 
+[LinkMeter website](https://linkmeter.moramadan.com/) · [العربية](https://linkmeter.moramadan.com/ar.html) · [Action release](https://github.com/m-ramadan-sec/linkmeter-action/releases/tag/v1.0.0) · [Download the app](https://github.com/m-ramadan-sec/LinkMeter/releases/latest)
+
 [![Offline tests](https://github.com/m-ramadan-sec/linkmeter-action/actions/workflows/test.yml/badge.svg)](https://github.com/m-ramadan-sec/linkmeter-action/actions/workflows/test.yml)
 
 Rank a saved LinkMeter comparison and enforce a minimum measured speed without connecting to hosts. Use a JSON export from [LinkMeter](https://github.com/m-ramadan-sec/LinkMeter) to compare file mirrors for a software release, a game update or a large dataset. The measurements come from your original test device.
