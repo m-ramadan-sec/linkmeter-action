@@ -1,0 +1,36 @@
+name: 'LinkMeter Download Report'
+description: 'Rank a saved LinkMeter comparison and enforce a minimum measured speed without connecting to hosts.'
+author: 'Mohamed Ramadan'
+branding:
+  icon: 'activity'
+  color: 'green'
+inputs:
+  report:
+    description: 'Workspace-relative JSON file'
+    required: true
+  min-mbps:
+    description: 'Minimum speed in Mbps for the fastest successful row'
+    default: '0'
+    required: false
+outputs:
+  winner:
+    description: 'Original input position or zero when all failed'
+    value: ${{ steps.check.outputs.winner }}
+  mbps:
+    description: 'Fastest successful rate in Mbps'
+    value: ${{ steps.check.outputs.mbps }}
+  successful:
+    description: 'Count of successful rows'
+    value: ${{ steps.check.outputs.successful }}
+  failed:
+    description: 'Count of failed rows'
+    value: ${{ steps.check.outputs.failed }}
+runs:
+  using: composite
+  steps:
+    - id: check
+      shell: bash
+      env:
+        REPORT: ${{ inputs.report }}
+        MINIMUM: ${{ inputs.min-mbps }}
+      run: python3 -I -B "$GITHUB_ACTION_PATH/run.py"

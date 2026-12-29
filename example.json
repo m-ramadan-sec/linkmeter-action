@@ -1,0 +1,5 @@
+[
+  {"ordinal": 1, "mbps": 17.5},
+  {"ordinal": 2, "mbps": 24.25},
+  {"ordinal": 3, "mbps": 0, "problem": "limited"}
+]
