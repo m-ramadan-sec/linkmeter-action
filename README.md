@@ -1,6 +1,6 @@
 # <img src="assets/icon.png" width="40" alt=""> LinkMeter Download Report
 
-[LinkMeter website](https://linkmeter.moramadan.com/) · [العربية](https://linkmeter.moramadan.com/ar.html) · [Action release](https://github.com/m-ramadan-sec/linkmeter-action/releases/tag/v1.0.0) · [Download the app](https://github.com/m-ramadan-sec/LinkMeter/releases/latest)
+[LinkMeter website](https://linkmeter.moramadan.com/) · [العربية](https://linkmeter.moramadan.com/ar.html) · [Marketplace](https://github.com/marketplace/actions/linkmeter-download-report) · [Action release](https://github.com/m-ramadan-sec/linkmeter-action/releases/tag/v1.0.0) · [Download the app](https://github.com/m-ramadan-sec/LinkMeter/releases/latest)
 
 [![Offline tests](https://github.com/m-ramadan-sec/linkmeter-action/actions/workflows/test.yml/badge.svg)](https://github.com/m-ramadan-sec/linkmeter-action/actions/workflows/test.yml)
 
