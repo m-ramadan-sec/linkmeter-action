@@ -56,3 +56,5 @@ jobs:
 No links are fetched. The summary lists up to ten successful input numbers and rates, omitting domains. Test conditions vary. A result cannot establish capacity or guarantee future throughput. This action trusts the supplied measurements. Do not commit signed URLs, private hostnames, real cookies, tokens or other secrets. Your workflow and its checkout still have access to any file you supply.
 
 Run `python3 -B -m unittest -v` locally. [MIT license](LICENSE) · [Security](SECURITY.md)
+
+Maintained by [Mohamed Ramadan](https://www.moramadan.com/) ([m-ramadan-sec](https://github.com/m-ramadan-sec)).
