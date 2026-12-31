@@ -1,6 +1,6 @@
 # <img src="assets/icon.png" width="40" alt=""> LinkMeter Download Report
 
-[LinkMeter website](https://linkmeter.moramadan.com/) · [العربية](https://linkmeter.moramadan.com/ar.html) · [Marketplace](https://github.com/marketplace/actions/linkmeter-download-report) · [Action release](https://github.com/m-ramadan-sec/linkmeter-action/releases/tag/v1.0.0) · [Download the app](https://github.com/m-ramadan-sec/LinkMeter/releases/latest)
+[LinkMeter website](https://linkmeter.moramadan.com/) · [العربية](https://linkmeter.moramadan.com/ar.html) · [Marketplace](https://github.com/marketplace/actions/linkmeter-download-report) · [Action release](https://github.com/m-ramadan-sec/linkmeter-action/releases/tag/v1.0.1) · [Download the app](https://github.com/m-ramadan-sec/LinkMeter/releases/latest)
 
 [![Offline tests](https://github.com/m-ramadan-sec/linkmeter-action/actions/workflows/test.yml/badge.svg)](https://github.com/m-ramadan-sec/linkmeter-action/actions/workflows/test.yml)
 
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - uses: m-ramadan-sec/linkmeter-action@v1.0.0
+      - uses: m-ramadan-sec/linkmeter-action@v1.0.1
         id: review
         with:
           report: report.json

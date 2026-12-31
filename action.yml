@@ -2,8 +2,8 @@ name: 'LinkMeter Download Report'
 description: 'Rank a saved LinkMeter comparison and enforce a minimum measured speed without connecting to hosts.'
 author: 'Mohamed Ramadan'
 branding:
-  icon: 'activity'
-  color: 'green'
+  icon: 'link'
+  color: 'yellow'
 inputs:
   report:
     description: 'Workspace-relative JSON file'
